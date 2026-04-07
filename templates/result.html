@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Parsed Resume Result</title>
+
+    <h3>Job Role</h3>
+    <p>{{ job_title }}</p>
+
+```
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+```
+
+</head>
+
+<body>
+
+<div class="main-container">
+
+```
+<div class="result-card">
+
+    <h1>Resume Analysis Result</h1>
+
+    <div class="result-box">
+
+        <p><strong>Name:</strong> {{ name }}</p>
+        <p><strong>Email:</strong> {{ email }}</p>
+        <p><strong>Phone:</strong> {{ phone }}</p>
+
+        <br>
+
+        <!-- Skills -->
+        <h3>Skills</h3>
+        <p>{{ skills }}</p>
+
+        <br>
+
+        <!-- Education -->
+        <h3>Education</h3>
+        <p>{{ education }}</p>
+
+        <br>
+
+        <!-- Score -->
+        <h3>Resume Match Score</h3>
+        <p>{{ score }} %</p>
+
+        <br>
+
+        <!-- Matched Skills -->
+        <h3>Matched Skills</h3>
+
+        <ul>
+            {% for skill in matched %}
+            <li>{{ skill }}</li>
+            {% endfor %}
+        </ul>
+
+        <br>
+
+        <!-- Selection Status -->
+        <h3>Status</h3>
+
+        {% if status == "Selected" %}
+        <p style="color:green;font-weight:bold;font-size:20px;">Selected ✅</p>
+        {% else %}
+        <p style="color:red;font-weight:bold;font-size:20px;">Rejected ❌</p>
+        {% endif %}
+
+    </div>
+
+    <br>
+
+    <a href="/" class="btn">Upload Another Resume</a>
+
+</div>
+```
+
+</div>
+
+</body>
+</html>

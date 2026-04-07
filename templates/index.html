@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title> Resume Parser  </title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial;
+    background-image:url("https://images.unsplash.com/photo-1556155092-490a1ba16284");
+    background-size:cover;
+    background-position:center;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.card{
+    background:white;
+    padding:40px;
+    width:420px;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0px 0px 20px rgba(0,0,0,0.2);
+}
+
+h1{
+    margin-bottom:10px;
+}
+
+p{
+    color:gray;
+    margin-bottom:20px;
+}
+
+input[type="file"]{
+    margin-bottom:15px;
+}
+
+textarea{
+    width:100%;
+    height:120px;
+    padding:10px;
+    border-radius:6px;
+    border:1px solid #ccc;
+}
+
+button{
+    width:100%;
+    padding:14px;
+    margin-top:20px;
+    border:none;
+    border-radius:8px;
+    background:#5b73e8;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#4a61d1;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>AI Resume Parser</h1>
+
+<p>Upload your resume and extract important information instantly</p>
+
+<form action="/upload" method="POST" enctype="multipart/form-data">
+
+<input type="file" name="resume" required>
+
+<br><br>
+
+
+<label for="job_description">Select Job Role</label>
+
+<select name="jd" id="job_description" required>
+
+<option value="">-- Select Job Role --</option>
+
+<option value="Python SQL Machine Learning Data Analysis Pandas NumPy Scikit-learn">
+Data Scientist
+</option>
+
+<option value="Python SQL Pandas Data Visualization Statistics Power BI">
+Data Analyst
+</option>
+
+<option value="Python SQL Machine Learning Deep Learning TensorFlow NLP">
+Machine Learning Engineer
+</option>
+
+<option value="Python Flask Django API Development SQL Git">
+Backend Developer
+</option>
+
+<option value="Python Artificial Intelligence Machine Learning Deep Learning SQL AI Tools Git">
+AI Engineer
+</option>
+
+<option value="Fundamental of Cyber Security Cyber Security Tools Fundamentals of Networking">
+GRC
+</option>
+
+<option value="Networking Protocols Operating System Programming Language Security Tools Linux Database Security">
+Security Testing
+</option>
+
+<option value="Technical Proficiency Critical/Analytical Thinking Problem Solving Communication & Collaboration Project Managememnt Adaptability & Continous Learning Ethical Behavior">
+Prompt Engineer
+</option>
+
+<option value="SIEM/EDR Proficiency Log Analysis & Detection Network Protocols & Security Incident Response & Forensics Automation & Scripting Cloud Security Fundamentals Threat Hunting">
+SOC Analyst
+</option>
+
+<option value="Network Security System Administration Programming/Scripting Cloud Security Vulnerability Management Incident Response">
+Information Security Engineer
+</option>
+
+<option value="Java Fundamentals Java Collections Framework Concurrency and Multithreading Exception Handling and JVM Tuning Spring Ecosystem Hibernate/JPA SQL & JDBC">
+Java Developer
+</option>
+
+<option value="SQL and Database Fundamentals Backup and Recovery Performance Tuning & Optimization Automation and Scripting Cloud and Infrastructure Security and Compliance Problem-Solving & Analytical Thinking">
+Database Administrator
+</option>
+
+
+</select>
+
+<button type="submit">Parse Resume</button>
+
+</form>
+
+</div>
+
+<style>
+select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 10px;
+}
+</style>
+
+<br><br>
+
+<label>Job Title</label><br>
+<input type="text" name="job_title" placeholder="Enter Job Title" required>
+
+<br><br>
+
+<label>Experience Required (Years)</label><br>
+<input type="number" name="experience" min="0" placeholder="Enter experience">
+
+<br><br>
+
+</body>
+</html>

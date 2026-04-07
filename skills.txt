@@ -1,0 +1,31 @@
+python
+java
+c++
+machine learning
+deep learning
+sql
+mysql
+postgresql
+flask
+django
+react
+angular
+nodejs
+aws
+azure
+docker
+kubernetes
+tensorflow
+pytorch
+pandas
+numpy
+power bi
+tableau
+excel
+git
+linux
+blockchain
+data engineering
+langchain
+generative ai
+prompt engineering
